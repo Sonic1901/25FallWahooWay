@@ -1,14 +1,21 @@
 # WahooWay - Accessible Navigation for UVA
+*This project is an independent initiative and is not officially recognized, endorsed by, or affiliated with the University of Virginia.*
 WahooWay is a campus navigation app designed to help users (especially those with mobility needs) navigate the University of Virginia campus using wheelchair-accessible paths, elevator awareness, alerts/obstacles, and real-time routing.
 
 Users can select routing mode (wheelchair / crutches / walking), avoid steep terrain, and view user-generated accessibility alerts on campus buildings and paths.
 
+## Core Contributions
+As a core developer on this semester-long mobile application, I spearheaded significant portions of the frontend architecture, mapping integration, and user experience using Flutter and Dart.  
+
+* **Mapping & Navigation:** Integrated Mapbox dependencies to power the core navigation experience. Implemented dynamic camera tracking that automatically centers on the user, follows their movement, and zooms in during active routing for improved usability. Engineered dynamic route ETA estimations based on real-time distance traveled.  
+* **UI/UX & Theming:** Designed and implemented an app-wide light and dark theme toggle, ensuring comprehensive visual consistency across search bars, maps, and alert icons. Enhanced application accessibility with scalable alert sizes and integrated custom university branding across the user interface.  
+* **Architecture & Code Quality:** Executed a comprehensive refactoring of the entire codebase to establish a more logical, maintainable architecture. Wrote extensive documentation, including adding comments to all Dart files and authoring the project's README with clear backend installation and usage instructions.
 
 ## Team Members
-1. Caitlin Fram (mvn5yd)
-2. Ethan Nguyen (bga6xn)
-3. Karina Yakubisin (yby5pg)
-4. Anissa Patel (enr2jy)
+1. Ethan Nguyen
+2. Caitlin Fram
+3. Karina Yakubisin
+4. Anissa Patel
 
 
 Build/Downloads
